@@ -14,8 +14,7 @@ interface ChatPageProps {
 }
 
 export default function ChatPage({ chat, caps, onOpenHistory }: ChatPageProps) {
-    const { threadId, messages, runState, eventError, input, setInput, sending, sendingThreadId, sendMessage } =
-        chat;
+    const { threadId, messages, runState, eventError, input, setInput, sending, sendingThreadId, sendMessage } = chat;
     const containerRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
